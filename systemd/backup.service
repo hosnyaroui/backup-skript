@@ -1,0 +1,6 @@
+[Unit]
+Description=Sicherung von /srv/daten
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/backup.sh /srv/daten /var/backups/daten 14
